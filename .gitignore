@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.npz
+*.npy
+*.wav
+*.mp3
+*.webp
+*.lnk
+*.log
+.env*
+.vscode/
+.idea/
+Thumbs.db
